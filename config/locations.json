@@ -1,0 +1,13 @@
+[
+    {
+        "id": "aliaga",
+        "name": "Aliaga",
+        "city": "Izmir",
+        "country": "Turkey",
+        "latitude": 38.79975,
+        "longitude": 26.97203,
+        "timezone": "Europe/Istanbul",
+        "model_domain": "cams_europe",
+        "is_active": true
+    }
+]

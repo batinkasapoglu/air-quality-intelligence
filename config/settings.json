@@ -1,0 +1,17 @@
+{
+    "api_url": "https://air-quality-api.open-meteo.com/v1/air-quality",
+    "timeout": 30,
+    "forecast_days": 3,
+    "past_days": 30,
+    "api_timezone": "GMT",
+    "hourly_variables": [
+        "pm2_5",
+        "pm10",
+        "nitrogen_dioxide",
+        "sulphur_dioxide",
+        "carbon_monoxide",
+        "ozone",
+        "dust",
+        "european_aqi"
+    ]
+}
